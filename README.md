@@ -28,4 +28,4 @@ Five participants, so results are descriptive only. The size of the effect in µ
 
 - Data: Robert Luke, [BIDS-NIRS-Tapping](https://github.com/rob-luke/BIDS-NIRS-Tapping)
 - Software: [MNE-Python](https://mne.tools) and [MNE-NIRS](https://mne.tools/mne-nirs/)
-- Starter code was written with Claude (AI). Interpretation is in progress and will be my own.
+- Starter code was written with Claude (AI). Interpretation is my own.
