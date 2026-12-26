@@ -1,0 +1,6 @@
+mne==1.13.2
+mne-nirs==0.7.3
+h5py
+pandas
+matplotlib
+jupyter
